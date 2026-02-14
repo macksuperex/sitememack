@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mack Moçambique | GTA Vice City Neon</title>
+<link rel="stylesheet" href="../style/style.css">
+</head>
+<body>
+
+<!-- SOM DE FUNDO OPCIONAL -->
+<audio id="musicaFundo" autoplay loop>
+  <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_4d3d33ef8d.mp3?filename=chill-vibes-ambient-111121.mp3" type="audio/mpeg">
+</audio>
+
+<div class="controle-musica">
+  <button onclick="toggleMusica()">⏯️ Pausar/Play Música</button>
+</div>
+
+<header>
+  <div class="logo">🇲🇿 MACK MOÇAMBIQUE</div>
+  <div class="titulo">GTA VICE CITY GUIDE 🎮</div>
+</header>
+
+<nav>
+  <a href="#inicio">🏠 Início</a>
+  <a href="#fivem">⬇️ FiveM</a>
+  <a href="#dicas">💰 Dinheiro</a>
+  <div class="menu">
+    <button class="menu-btn">⋮</button>
+    <div class="menu-content">
+      <a href="#historia">📚 História</a>
+    </div>
+  </div>
+</nav>
+
+<section id="inicio">
+<h2>🔥 Bem-vindo ao estilo GTA Vice City</h2>
+<p>Aprenda tudo sobre GTA Online e FiveM com cores neon estilo anos 80 💎</p>
+</section>
+
+<section id="fivem">
+<h2>⬇️ Baixar FiveM</h2>
+<p>FiveM permite jogar GTA RP com milhares de jogadores 🌍</p>
+<button onclick="window.open('https://fivem.net')">🔥 DOWNLOAD FiveM</button>
+</section>
+
+<section id="dicas">
+<h2>💰 Dicas de RP</h2>
+<ul>
+<li>✔ Fazer missões</li>
+<li>✔ Comprar carros</li>
+<li>✔ Jogar RP</li>
+<li>✔ Entrar em servidores confiáveis</li>
+</ul>
+</section>
+
+<section id="historia">
+<h2>📚 O Pequeno Príncipe</h2>
+<p>O Pequeno Príncipe viaja entre planetas, aprendendo sobre amizade, amor e responsabilidade ❤️</p>
+</section>
+
+<footer>
+⭐ GTA Vice City Neon Site by Mack Moçambique 🇲🇿
+</footer>
+
+<script>
+function toggleMusica() {
+  const musica = document.getElementById("musicaFundo");
+  if (musica.paused) { musica.play(); } else { musica.pause(); }
+  musica.volume = 0.05;
+}
+window.onload = () => { document.getElementById("musicaFundo").volume = 0.05; };
+</script>
+
+</body>
+</html>
+
